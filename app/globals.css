@@ -206,3 +206,21 @@ h1, h2, p { margin: 0; }
 .cover:has(.cover-img) .badges { top: auto; bottom: 10px; }
 .cover:has(.cover-img) .badge-19 { top: auto; bottom: 8px; }
 .hero-img { object-position: center 0; }
+
+/* 일러스트 표지 위 제목 로고 */
+.cover { container-type: inline-size; }
+.cover-title { position: absolute; left: 0; right: 0; top: 0; padding: 9cqw 8cqw 0; display: flex; flex-direction: column; align-items: center; gap: 2cqw; text-align: center; pointer-events: none; }
+.cover-title-main { font-size: clamp(15px, 14.5cqw, 30px); line-height: 1.08; color: #fff; word-break: keep-all; text-shadow: 0 0.6cqw 0 rgba(0,0,0,0.45), 0 0 2cqw rgba(0,0,0,0.55), 0 0 0.4cqw rgba(0,0,0,0.8); letter-spacing: -0.02em; }
+.cover-title-sub { font-size: clamp(9px, 5cqw, 11px); color: rgba(255,255,255,0.9); text-shadow: 0 0 1.4cqw rgba(0,0,0,0.8); }
+.cover-title-bold .cover-title-main { font-family: 'Black Han Sans', sans-serif; color: #FFF6D6; }
+.cover-title-round .cover-title-main { font-family: 'Do Hyeon', sans-serif; font-size: clamp(16px, 16cqw, 32px); }
+.cover-title-cute .cover-title-main { font-family: 'Jua', sans-serif; color: #FFF7C2; text-shadow: 0 0 0 #000, 0.5cqw 0.5cqw 0 #E8557A, 0 0 2cqw rgba(0,0,0,0.35); }
+.cover-title-serif .cover-title-main { font-family: 'Nanum Myeongjo', serif; font-weight: 800; color: #FFF1F4; text-shadow: 0 0 2cqw rgba(120,20,60,0.8), 0 0.4cqw 0 rgba(0,0,0,0.35); }
+.cover-title-brush .cover-title-main { font-family: 'Nanum Brush Script', cursive; font-size: clamp(20px, 21cqw, 40px); color: #111; text-shadow: 0 0 2cqw rgba(255,255,255,0.9); }
+.cover-title-horror .cover-title-main { font-family: 'Black Han Sans', sans-serif; color: #FF4A4A; text-shadow: 0 0 2.4cqw rgba(255,0,0,0.6), 0 0.6cqw 0 #000; }
+.cover-title-brush .cover-title-sub { color: #222; text-shadow: none; }
+.cover:has(.cover-title) .badges { top: auto; bottom: 10px; }
+.cover-title { background: linear-gradient(rgba(10, 8, 20, 0.62), rgba(10, 8, 20, 0.38) 60%, rgba(10, 8, 20, 0)); padding-bottom: 14cqw; }
+.cover-title-brush .cover-title-main { color: #FFFFFF; text-shadow: 0 0 2cqw rgba(0,0,0,0.8), 0 0.5cqw 0 rgba(0,0,0,0.6); }
+.cover-title-brush .cover-title-sub { color: rgba(255,255,255,0.9); text-shadow: 0 0 1.4cqw rgba(0,0,0,0.8); }
+.cover-title-main { white-space: pre-line; }

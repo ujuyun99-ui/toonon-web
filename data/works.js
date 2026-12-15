@@ -31,8 +31,24 @@ const RAW = [
   ['우리 집 AI 집사', '조은별', '일상', 6, 'new'],
 ];
 
-// 일러스트 표지가 있는 작품 (public/covers/*.webp)
+// 표지 이미지 (public/covers). .webp는 제목이 그려진 완성 표지, .svg는 일러스트에 제목을 화면에서 얹는 표지입니다.
 const COVER_IMAGES = {
+  '달이 두 개 뜨는 밤': '/covers/two-moons.svg',
+  '회귀한 막내 기사': '/covers/regressed-knight.svg',
+  '옥상 위 밴드부': '/covers/rooftop-band.svg',
+  '계약 연애 백 일': '/covers/contract-love.svg',
+  '마지막 버스의 유령': '/covers/last-bus.svg',
+  '시골 수의사 일지': '/covers/country-vet.svg',
+  '황녀의 두 번째 정원': '/covers/princess-garden.svg',
+  '강철 심장 고등학교': '/covers/steel-heart.svg',
+  '빵집 주인은 마법사': '/covers/magic-bakery.svg',
+  '소문난 형사들': '/covers/detectives.svg',
+  '별을 줍는 소년': '/covers/star-boy.svg',
+  '7번 국도 레이서': '/covers/route7.svg',
+  '늑대 공작의 비서': '/covers/wolf-duke.svg',
+  '도시 괴담 수집가': '/covers/urban-legend.svg',
+  '백 년 만의 귀환': '/covers/hundred-years.svg',
+  '우리 집 AI 집사': '/covers/ai-butler.svg',
   '새벽 세 시 편의점': '/covers/night-store.webp',
   '검은 소매의 검객': '/covers/black-sleeve.webp',
   '우리 반 전학생은 고양이': '/covers/cat-transfer.webp',
@@ -43,7 +59,7 @@ const COVER_IMAGES = {
 export const works = RAW.map(([title, author, genre, day, badges], i) => {
   const [bg, fg, fg2] = PALETTE[i % PALETTE.length];
   return {
-    id: `w${i + 1}`, title, author, genre, day, bg, fg, fg2, image: COVER_IMAGES[title],
+    id: `w${i + 1}`, title, author, genre, day, bg, fg, fg2, image: COVER_IMAGES[title], titleOnCover: (COVER_IMAGES[title] || '').endsWith('.svg'),
     shape: SHAPES[i % SHAPES.length],
     up: badges.includes('up'), free: badges.includes('free'), isNew: badges.includes('new'),
   };
