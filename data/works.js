@@ -17,7 +17,7 @@ const RAW = [
   ['심해 연구소 7구역', '박노을', '스릴러', 2, ''],
   ['퇴근 후 던전', '정우주', '액션', 2, 'up free'],
   ['계약 연애 백 일', '문채원', '로맨스', 2, 'up'],
-  ['마지막 버스의 유령', '오지안', '공포', 3, 'new'],
+  ['감자 닮은 그이', '오지안', '로맨스', 3, 'new'],
   ['시골 수의사 일지', '강다온', '일상', 3, 'free'],
   ['황녀의 두 번째 정원', '유나래', '로맨스', 3, 'up'],
   ['강철 심장 고등학교', '임건우', '액션', 4, 'up'],
@@ -26,7 +26,7 @@ const RAW = [
   ['별을 줍는 소년', '홍시우', '드라마', 5, 'new'],
   ['7번 국도 레이서', '남도현', '액션', 5, 'up'],
   ['늑대 공작의 비서', '안소율', '로맨스', 5, 'free'],
-  ['도시 괴담 수집가', '권태오', '공포', 6, 'up'],
+  ['사랑하는 그대에게', '권태오', '로맨스', 6, 'up'],
   ['백 년 만의 귀환', '장무진', '무협', 6, 'free'],
   ['우리 집 AI 집사', '조은별', '일상', 6, 'new'],
 ];
@@ -37,7 +37,7 @@ const COVER_IMAGES = {
   '회귀한 막내 기사': '/covers/regressed-knight.webp',
   '옥상 위 밴드부': '/covers/rooftop-band.webp',
   '계약 연애 백 일': '/covers/contract-love.webp',
-  '마지막 버스의 유령': '/covers/last-bus.webp',
+  '감자 닮은 그이': '/covers/potato-guy.webp',
   '시골 수의사 일지': '/covers/country-vet.webp',
   '황녀의 두 번째 정원': '/covers/princess-garden.webp',
   '강철 심장 고등학교': '/covers/steel-heart.webp',
@@ -46,7 +46,7 @@ const COVER_IMAGES = {
   '별을 줍는 소년': '/covers/star-boy.webp',
   '7번 국도 레이서': '/covers/route7.webp',
   '늑대 공작의 비서': '/covers/wolf-duke.webp',
-  '도시 괴담 수집가': '/covers/urban-legend.webp',
+  '사랑하는 그대에게': '/covers/dear-you.webp',
   '백 년 만의 귀환': '/covers/hundred-years.webp',
   '우리 집 AI 집사': '/covers/ai-butler.webp',
   '새벽 세 시 편의점': '/covers/night-store.webp',
@@ -72,7 +72,7 @@ export const adultWork = {
 
 export const days = ['월', '화', '수', '목', '금', '토', '일'];
 
-export const genres = ['전체', '판타지', '로맨스', '액션', '드라마', '스릴러', '무협', '일상', '공포'];
+export const genres = ['전체', '판타지', '로맨스', '액션', '드라마', '스릴러', '무협', '일상'];
 
 // 랭킹 순서는 예시입니다. 실제로는 기간별 열람·결제 데이터로 계산합니다.
 export const rankingOrder = [4, 0, 7, 11, 17, 12, 3, 8, 13, 1, 18, 6, 9, 15, 2, 19, 5, 10, 14, 16, 20];
