@@ -33,22 +33,22 @@ const RAW = [
 
 // 표지 이미지 (public/covers). .webp는 제목이 그려진 완성 표지, .svg는 일러스트에 제목을 화면에서 얹는 표지입니다.
 const COVER_IMAGES = {
-  '달이 두 개 뜨는 밤': '/covers/two-moons.svg',
-  '회귀한 막내 기사': '/covers/regressed-knight.svg',
-  '옥상 위 밴드부': '/covers/rooftop-band.svg',
-  '계약 연애 백 일': '/covers/contract-love.svg',
-  '마지막 버스의 유령': '/covers/last-bus.svg',
-  '시골 수의사 일지': '/covers/country-vet.svg',
-  '황녀의 두 번째 정원': '/covers/princess-garden.svg',
-  '강철 심장 고등학교': '/covers/steel-heart.svg',
-  '빵집 주인은 마법사': '/covers/magic-bakery.svg',
-  '소문난 형사들': '/covers/detectives.svg',
-  '별을 줍는 소년': '/covers/star-boy.svg',
-  '7번 국도 레이서': '/covers/route7.svg',
-  '늑대 공작의 비서': '/covers/wolf-duke.svg',
-  '도시 괴담 수집가': '/covers/urban-legend.svg',
-  '백 년 만의 귀환': '/covers/hundred-years.svg',
-  '우리 집 AI 집사': '/covers/ai-butler.svg',
+  '달이 두 개 뜨는 밤': '/covers/two-moons.webp',
+  '회귀한 막내 기사': '/covers/regressed-knight.webp',
+  '옥상 위 밴드부': '/covers/rooftop-band.webp',
+  '계약 연애 백 일': '/covers/contract-love.webp',
+  '마지막 버스의 유령': '/covers/last-bus.webp',
+  '시골 수의사 일지': '/covers/country-vet.webp',
+  '황녀의 두 번째 정원': '/covers/princess-garden.webp',
+  '강철 심장 고등학교': '/covers/steel-heart.webp',
+  '빵집 주인은 마법사': '/covers/magic-bakery.webp',
+  '소문난 형사들': '/covers/detectives.webp',
+  '별을 줍는 소년': '/covers/star-boy.webp',
+  '7번 국도 레이서': '/covers/route7.webp',
+  '늑대 공작의 비서': '/covers/wolf-duke.webp',
+  '도시 괴담 수집가': '/covers/urban-legend.webp',
+  '백 년 만의 귀환': '/covers/hundred-years.webp',
+  '우리 집 AI 집사': '/covers/ai-butler.webp',
   '새벽 세 시 편의점': '/covers/night-store.webp',
   '검은 소매의 검객': '/covers/black-sleeve.webp',
   '우리 반 전학생은 고양이': '/covers/cat-transfer.webp',
@@ -78,7 +78,7 @@ export const genres = ['전체', '판타지', '로맨스', '액션', '드라마'
 export const rankingOrder = [4, 0, 7, 11, 17, 12, 3, 8, 13, 1, 18, 6, 9, 15, 2, 19, 5, 10, 14, 16, 20];
 
 export const banners = [
-  { tag: '이번 주 신작', meta: '판타지 · 매주 월요일', title: '달이 두 개 뜨는 밤', desc: '두 번째 달이 뜬 날부터, 열일곱 살 서하는 다른 사람의 꿈속을 걷게 되었다.', cta: '1화 무료로 보기', href: '/#w1', bg: '#17132E', art: '#2A1F66', a: '#F5D76E', b: '#9C8CFF' },
+  { tag: '이번 주 신작', meta: '판타지 · 매주 월요일', title: '달이 두 개 뜨는 밤', desc: '두 번째 달이 뜬 날부터, 열일곱 살 서하는 다른 사람의 꿈속을 걷게 되었다.', cta: '1화 무료로 보기', href: '/#w1', image: '/covers/two-moons.webp', bg: '#17132E', art: '#2A1F66', a: '#F5D76E', b: '#9C8CFF' },
   { tag: '기다리면 무료', meta: '액션 · 매주 수요일', title: '퇴근 후 던전', desc: '오후 6시 정각, 회사원 정우주의 두 번째 출근이 시작된다.', cta: '지금 무료로 보기', href: '/#w8', image: '/covers/after-work.webp', bg: '#14141A', art: '#26262E', a: '#F5B700', b: '#8A8A96' },
   { tag: '작가 모집', meta: '수익 60% 매월 정산', title: '당신의 연재를 기다립니다', desc: '원고 업로드부터 연재 일정, 정산까지 작가 스튜디오에서 한 번에.', cta: '작가 스튜디오 알아보기', href: '/#studio', bg: '#0B3A2E', art: '#0F7A5C', a: '#BFF2DC', b: '#FFE38A' },
 ];

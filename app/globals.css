@@ -224,3 +224,6 @@ h1, h2, p { margin: 0; }
 .cover-title-brush .cover-title-main { color: #FFFFFF; text-shadow: 0 0 2cqw rgba(0,0,0,0.8), 0 0.5cqw 0 rgba(0,0,0,0.6); }
 .cover-title-brush .cover-title-sub { color: rgba(255,255,255,0.9); text-shadow: 0 0 1.4cqw rgba(0,0,0,0.8); }
 .cover-title-main { white-space: pre-line; }
+/* 완성 표지(제목 포함): 배지는 왼쪽 위 작게, 19 표시는 오른쪽 아래 */
+.cover:has(.cover-img) .badges { top: 8px; left: 8px; bottom: auto; }
+.cover:has(.cover-img) .badge { font-size: 10px; padding: 2px 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.3); }
